@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1769071827 source:c:\clasa 9 cc++\puiac\problema\main.cpp
+	<iostream>
+	<chrono>
+	<thread>
+
